@@ -1,13 +1,13 @@
 [package]
-name = "palabrea"
+name = "rincon-didactico"
 version = "0.1.0"
 edition = "2021"
-description = "Generadores dinámicos en PDF de materiales didácticos (Palabrea, Operaciones Aritméticas y Lectura/Escritura)"
+description = "Generadores dinámicos en PDF de materiales didácticos (Rincón Didáctico, Palabrea, Operaciones Aritméticas y Lectura/Escritura)"
 authors = ["Materiales Didácticos"]
 default-run = "lectura"
 
 [[bin]]
-name = "palabrea"
+name = "rincon-didactico"
 path = "src/main.rs"
 
 [[bin]]
